@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(180, 229, 248);
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #6969ff;
+}
+
+.input-container {
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+input {
+    border-radius: 5px;
+    border: 2px solid #5757e5;
+    padding: 10px;
+}
+
+button {
+    border-radius: 5px;
+    background: #428ae5;
+    color: white;
+    padding: 0px 10px;
+}
+
+button:hover {
+    transition: 0.5s;
+    background-color: #0056b3;
+}
+
+.container {
+    height: 500px;
+    width: 400px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 20px;
+    margin: 100px 0 0 700px;
+}
+
+ul {
+    padding: 30px;
+    list-style: none;
+}
+
+li {
+    display: flex;
+    justify-content: space-around;
+}
+
+li button {
+    background: transparent;
+    color: #34a853;
+    padding: 0px 10px;
+    border: none;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: 0.3s;
+    font-size: 20px;
+}
+
+li button:hover {
+    background-color: #0c661b;
+    color: white;
+}
+
+li .remove-btn {
+    color: white;
+    background: #ea4335;
+    padding: 0px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: 0.3s;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+li .remove-btn:hover {
+    background-color: #b71c1c;
+    color: white;
+}
+
+li span {
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
